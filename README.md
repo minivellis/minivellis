@@ -68,4 +68,3 @@ Desarrollador recién titulado en **Desarrollo de Aplicaciones Multiplataforma (
 
 * **Email:** [ivanvellisca13@gmail.com](mailto:ivanvellisca13@gmail.com)
 * **GitHub:** [@ivanvellisca13](https://github.com/ivanvellisca13)
-* **Teléfono:** 622 719 020
