@@ -22,7 +22,7 @@ Mi objetivo con este perfil y mis proyectos es documentar mi progreso, practicar
 
 Puedes encontrarme en:  
 - GitHub: [minivellis](https://github.com/minivellis)  
-- Email: velliscavara@gmail.com
+- Email: ivanvellisca13@gmail.com
 
 ---
 
